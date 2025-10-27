@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>StreamMax BR — Seu entretenimento completo</title>
+  <meta name="description" content="StreamMax BR — Assista em Smart TV, celular, tablet e PC. Planos mensais, trimestrais, semestrais e anual." />
+  <style>
+    :root{--blue:#003366;--yellow:#ffd700;--white:#fff;--muted:#f5f7fa;--max-width:1100px}
+    *{box-sizing:border-box}
+    body{font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; margin:0; color:#222;background:#fbfcfe}
+    .wrap{max-width:var(--max-width);margin:0 auto;padding:24px}
+    header{display:flex;align-items:center;justify-content:space-between;padding:16px 0}
+    .logo{display:flex;align-items:center;gap:12px}
+    .logo img{height:54px}
+    .brand{font-weight:700;font-size:20px;color:var(--blue)}
+    .brand span{color:var(--yellow);margin-left:6px;font-weight:800}
+    .hero{background:linear-gradient(90deg, rgba(0,51,102,0.06), rgba(255,215,0,0.03));border-radius:12px;padding:28px;display:flex;gap:24px;align-items:center}
+    .hero-text{flex:1}
+    .kicker{display:inline-block;background:var(--blue);color:#fff;padding:6px 10px;border-radius:6px;font-size:13px}
+    h1{margin:12px 0 8px;font-size:28px}
+    p.lead{margin:0;color:#333;line-height:1.4}
+    .cta{margin-top:18px}
+    .btn{background:var(--yellow);border:none;padding:12px 18px;border-radius:8px;font-weight:700;cursor:pointer;text-decoration:none;color:#003}
+    .btn.secondary{background:transparent;border:2px solid var(--blue);color:var(--blue)}
+    .hero-media{width:340px}
+    .card{background:var(--white);padding:16px;border-radius:10px;box-shadow:0 6px 18px rgba(16,24,40,0.06)}
+    .features{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:22px 0}
+    .feature{background:var(--muted);padding:14px;border-radius:10px}
+    .feature h4{margin:6px 0}
+    .plans{display:flex;gap:16px;flex-wrap:wrap;margin:24px 0}
+    .plan{flex:1 1 220px;background:linear-gradient(180deg,#fff, #fbfdff);border:1px solid #e8eef7;border-radius:12px;padding:18px;min-width:220px}
+    .plan h3{margin:6px 0;font-size:18px}
+    .price{font-size:22px;font-weight:800;color:var(--blue);margin:12px 0}
+    .plan ul{padding-left:18px;margin:10px 0;text-align:left}
+    .plan .buy{display:inline-block;margin-top:12px;padding:10px 14px;border-radius:8px;background:var(--blue);color:#fff;text-decoration:none}
+    .faq{margin:22px 0}
+    footer{border-top:1px solid #eef2f7;padding:18px 0;margin-top:34px;color:#555}
+    .flex{display:flex;gap:12px;align-items:center}
+    @media(max-width:900px){
+      .hero{flex-direction:column;text-align:center}
+      .hero-media{width:100%}
+      .features{grid-template-columns:repeat(1,1fr)}
+      .plans{flex-direction:column}
+      header{flex-direction:column;gap:12px}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">
+        <img src="logo.png" alt="StreamMax BR" />
+        <div class="brand">StreamMax <span>BR</span></div>
+      </div>
+      <nav class="flex">
+        <a href="#plans" class="btn secondary">Conheça os planos</a>
+        <a href="https://wa.me/55XXXXXXXXXXX" class="btn">Fale conosco</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="hero-text">
+        <div class="kicker">Assine agora</div>
+        <h1>Conteúdo ilimitado por um valor que cabe no seu bolso</h1>
+        <p class="lead">Assista seus filmes, séries, animes e canais ao vivo em Smart TV, celular, tablet e PC. Planos flexíveis e suporte dedicado.</p>
+        <div class="cta">
+          <a href="#plans" class="btn">Ver planos</a>
+          <a href="https://wa.me/55XXXXXXXXXXX" class="btn secondary" style="margin-left:8px">Suporte via WhatsApp</a>
+        </div>
+      </div>
+
+      <div class="hero-media">
+        <div class="card">
+          <h4>Compatível com:</h4>
+          <p>Smart TV · TV Box · Chromecast · Smartphone · Tablet · PC</p>
+          <hr />
+          <h4>Experimentação</h4>
+          <p>Teste por 7 dias sem compromisso.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="features">
+      <div class="feature">
+        <h4>Qualidade</h4>
+        <p>SD / HD / FHD / 4K com estabilidade.</p>
+      </div>
+      <div class="feature">
+        <h4>Conteúdo</h4>
+        <p>Filmes, séries, animes e canais ao vivo.</p>
+      </div>
+      <div class="feature">
+        <h4>Suporte</h4>
+        <p>Suporte rápido via WhatsApp após a compra.</p>
+      </div>
+    </section>
+
+    <section id="plans">
+      <h2>Escolha seu plano</h2>
+      <div class="plans">
+        <article class="plan">
+          <h3>Mensal</h3>
+          <div class="price">R$ 29,90</div>
+          <ul>
+            <li>3 telas simultâneas</li>
+            <li>Mais de 60.000 conteúdos</li>
+            <li>Qualidade SD/HD/FHD/4K</li>
+            <li>Guia de programação (EPG)</li>
+            <li>Suporte via WhatsApp</li>
+          </ul>
+          <a class="buy" href="https://pay.example.com/checkout?plan=mensal">Comprar agora</a>
+        </article>
+
+        <article class="plan">
+          <h3>Trimestral</h3>
+          <div class="price">R$ 39,90</div>
+          <ul>
+            <li>3 telas simultâneas</li>
+            <li>Mais de 60.000 conteúdos</li>
+            <li>30% de desconto comparado ao mensal</li>
+            <li>Renovação simples</li>
+            <li>Suporte via WhatsApp</li>
+          </ul>
+          <a class="buy" href="https://pay.example.com/checkout?plan=trimestral">Comprar agora</a>
+        </article>
+
+        <article class="plan">
+          <h3>Semestral</h3>
+          <div class="price">R$ 69,90</div>
+          <ul>
+            <li>4 telas simultâneas</li>
+            <li>Mais de 60.000 conteúdos</li>
+            <li>Melhor custo-benefício</li>
+            <li>Suporte via WhatsApp</li>
+          </ul>
+          <a class="buy" href="https://pay.example.com/checkout?plan=semestral">Comprar agora</a>
+        </article>
+
+        <article class="plan">
+          <h3>Anual</h3>
+          <div class="price">R$ 129,90</div>
+          <ul>
+            <li>4 telas simultâneas</li>
+            <li>Mais de 60.000 conteúdos</li>
+            <li>Desconto exclusivo para assinatura anual</li>
+            <li>Suporte prioritário</li>
+          </ul>
+          <a class="buy" href="https://pay.example.com/checkout?plan=anual">Comprar agora</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="faq">
+      <h3>Perguntas frequentes</h3>
+      <p><strong>Precisa de internet?</strong> Sim, é necessário internet. A maioria dos clientes usa internet 4G/ADSL/FTTH sem problemas.</p>
+      <p><strong>Como recebo o acesso?</strong> Imediatamente após o pagamento confirmado você receberá instruções por e-mail e o link para o suporte.</p>
+      <p><strong>Posso usar em quantos aparelhos?</strong> Os planos variam entre 3 e 4 telas simultâneas conforme o plano.</p>
+    </section>
+
+    <footer>
+      <div class="wrap" style="padding:0">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+          <div>
+            <strong>StreamMax BR</strong><br />
+            Seu entretenimento completo em qualquer lugar.
+          </div>
+          <div class="flex">
+            <a href="mailto:suporte@streammaxbr.com">suporte@streammaxbr.com</a>
+            <span>·</span>
+            <a href="https://wa.me/55XXXXXXXXXXX">(WhatsApp)</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click',function(e){
+        e.preventDefault();
+        const id = this.getAttribute('href').slice(1);
+        const el = document.getElementById(id);
+        if(el) el.scrollIntoView({behavior:'smooth'});
+      })
+    })
+  </script>
+</body>
+</html>
